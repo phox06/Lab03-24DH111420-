@@ -1,0 +1,38 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <script src="JS/vidu03.js"></script>
+    <script language="JavaScript">
+        function HienThi(name) {
+            alert(name);
+        }
+    </script>
+    <script language="JavaScript">
+        var Ten, Tuoi;
+        Ten = prompt("Bạn hãy nhập vào tên", "");
+        Tuoi = prompt("Bạn hãy nhập vào tuổi: ", 20);
+        document.write("Chào bạn: <B>" + Ten + "</B>");
+        document.write("<BR>");
+        document.write("Tuổi của bạn là:<U>" + Tuoi + "</U>");
+    </script>
+</head>
+<body>
+    <script language="JavaScript">
+        function HienThi(name) {
+            alert(name);
+        }
+    </script>
+    <form name="form1">
+        <input type="button" name="Welcome" value="Welcome"
+               onclick="HienThi(msg.value);" />
+        <input type="text" name="msg" value="Welcome to JavaScript" size="30" />
+    </form>
+
+
+</body>
+</html>
