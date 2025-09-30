@@ -1,19 +1,65 @@
 ﻿@{
-    Layout = null;
+    ViewData["Title"] = "Bài 1";
 }
 
-<!DOCTYPE html>
+<style>
+    .error-message {
+        color: red;
+        font-style: italic;
+        margin-left: 10px;
+    }
+</style>
 
-<html>
-<head>
-    <script src="~/Scripts/B1.js"></script>
+<div class="container">
+    <h2 class="text-primary text-center">PHIẾU THAM GIA CLB TIN HỌC LUBU</h2>
+    <hr />
+    <form name="registrationForm" onsubmit="return false;">
+        <div class="row mb-3 align-items-center">
+            <div class="col-2"><label for="maSV">Mã sinh viên :</label></div>
+            <div class="col-4"><input type="text" class="form-control" id="maSV" placeholder="Nhập Mã SV"></div>
+            <div class="col-6"><span id="maSVError" class="error-message"></span></div>
+        </div>
+        <div class="row mb-3 align-items-center">
+            <div class="col-2"><label for="hoTen">Họ và tên :</label></div>
+            <div class="col-4"><input type="text" class="form-control" id="hoTen" placeholder="Nhập Họ và tên"></div>
+            <div class="col-6"><span id="hoTenError" class="error-message"></span></div>
+        </div>
+        <div class="row mb-3 align-items-center">
+            <div class="col-2"><label for="tuoi">Tuổi :</label></div>
+            <div class="col-4"><input type="text" class="form-control" id="tuoi" placeholder="Nhập tuổi > 18"></div>
+            <div class="col-6"><span id="tuoiError" class="error-message"></span></div>
+        </div>
+        <div class="row mb-3 align-items-center">
+            <div class="col-2"><label>Ngoại ngữ :</label></div>
+            <div class="col-4">
+                <input type="checkbox" name="ngoaiNgu" value="Anh"> Anh
+                <input type="checkbox" name="ngoaiNgu" value="Pháp"> Pháp
+                <input type="checkbox" name="ngoaiNgu" value="Nhật"> Nhật
+            </div>
+            <div class="col-6"><span id="ngoaiNguResult" class="error-message" style="color:blue;"></span></div>
+        </div>
+        <div class="row mb-3 align-items-center">
+            <div class="col-2"><label for="chuyenNganh">Chuyên ngành :</label></div>
+            <div class="col-4">
+                <select class="form-select" id="chuyenNganh">
+                    <option value="Hệ thống">Hệ thống</option>
+                    <option value="Phần mềm">Phần mềm</option>
+                    <option value="Mạng máy tính">Mạng máy tính</option>
+                </select>
+            </div>
+        </div>
+        <div class="row mb-3 align-items-center">
+            <div class="col-2"><label for="soTruong">Sở trường :</label></div>
+            <div class="col-4"><input type="text" class="form-control" id="soTruong" readonly></div>
+        </div>
+        <div class="row mb-3 align-items-center">
+            <div class="col-2"></div>
+            <div class="col-4"><button type="button" id="btnDangKy" class="btn btn-primary">Đăng ký</button></div>
+            <div class="col-6"><span id="generalError" class="error-message"></span></div>
+        </div>
+    </form>
+</div>
 
-    <meta name="viewport" content="width=device-width" />
-    <title></title>
-</head>
-<body>
-    <div>
-    
-    </div>
-</body>
-</html>
+@section Scripts {
+    <script src="~/js/B1.js"></script>
+}
