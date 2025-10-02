@@ -1,0 +1,61 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+
+
+<style>
+    .error-message {
+        color: red;
+        font-style: italic;
+        font-size: 0.9em;
+        height: 1em; /* Giữ không gian cho thông báo lỗi */
+    }
+</style>
+
+<script src="~/Scripts/B2.js"></script>
+<div class="container">
+    <h2 class="text-primary text-center">ĐIỀN THÔNG TIN GIAO HÀNG</h2>
+    <hr />
+    <form onsubmit="return false;">
+        <div class="mb-2">
+            <label for="ten">Tên</label>
+            <input type="text" class="form-control" id="ten" data-error-msg="Vui lòng nhập tên">
+            <div id="tenError" class="error-message"></div>
+        </div>
+        <div class="mb-2">
+            <label for="diaChi">Địa chỉ</label>
+            <input type="text" class="form-control" id="diaChi" data-error-msg="Vui lòng nhập địa chỉ">
+            <div id="diaChiError" class="error-message"></div>
+        </div>
+        <div class="mb-2">
+            <label for="tinhThanh">Tỉnh/Thành phố</label>
+            <input type="text" class="form-control" id="tinhThanh" data-error-msg="Vui lòng nhập tỉnh/thành phố">
+            <div id="tinhThanhError" class="error-message"></div>
+        </div>
+        <div class="mb-2">
+            <label for="quanHuyen">Quận/Huyện</label>
+            <input type="text" class="form-control" id="quanHuyen" data-error-msg="Vui lòng nhập quận/huyện">
+            <div id="quanHuyenError" class="error-message"></div>
+        </div>
+        <div class="mb-2">
+            <label for="phuongXa">Phường/Xã</label>
+            <input type="text" class="form-control" id="phuongXa" data-error-msg="Vui lòng nhập phường/xã">
+            <div id="phuongXaError" class="error-message"></div>
+        </div>
+        <div class="mb-2">
+            <label for="soDienThoai">Số điện thoại</label>
+            <input type="text" class="form-control" id="soDienThoai">
+            <div id="soDienThoaiError" class="error-message"></div>
+        </div>
+        <div class="mt-4">
+            <button id="btnVanPhong" class="btn btn-secondary">Văn phòng</button>
+            <button id="btnNhaRieng" class="btn btn-secondary">Nhà riêng</button>
+            <button id="btnLuu" class="btn btn-success float-end">Lưu</button>
+        </div>
+    </form>
+</div>
+
+

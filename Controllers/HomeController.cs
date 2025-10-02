@@ -74,5 +74,21 @@ namespace Lab03_24DH111420.Controllers
             return View();
 
         }
+        public ActionResult B2()
+        {
+            return View();
+        }
+        public ActionResult B3()
+        {
+            return View();
+        }
+        public ActionResult B4()
+        {
+            return View();
+        }
+        public ActionResult B5()
+        {
+            return View();
+        }
     }
 }

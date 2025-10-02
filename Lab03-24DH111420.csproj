@@ -147,6 +147,10 @@
     <Content Include="Global.asax" />
     <Content Include="Content\Site.css" />
     <Content Include="Scripts\B1.js" />
+    <Content Include="Scripts\B2.js" />
+    <Content Include="Scripts\B3.js" />
+    <Content Include="Scripts\B4.js" />
+    <Content Include="Scripts\B5.js" />
     <Content Include="Scripts\bootstrap.bundle.js" />
     <Content Include="Scripts\bootstrap.bundle.min.js" />
     <Content Include="Scripts\bootstrap.esm.js" />
@@ -188,6 +192,10 @@
     <Content Include="Views\Home\vd8.cshtml" />
     <Content Include="Views\Home\vd9.cshtml" />
     <Content Include="Views\Home\B1.cshtml" />
+    <Content Include="Views\Home\B2.cshtml" />
+    <Content Include="Views\Home\B3.cshtml" />
+    <Content Include="Views\Home\B4.cshtml" />
+    <Content Include="Views\Home\B5.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
